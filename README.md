@@ -247,9 +247,13 @@ Our mission is to provide healthy, safe and refreshing water for homes and offic
 <input type="tel" placeholder="Phone Number">
 
 <select id="product">
-<option>500ml Bottle</option>
-<option>1.5L Bottle</option>
-<option>19L Water Can</option>
+<option>500ml Bottle</<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/b862435d-a0b9-40ab-8cdf-d0e65e29620c" />
+>
+<option>1.5L Bottle</<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/6d95e7d7-8d19-4870-b6ec-6340bf83aaa4" />
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/00e94ff6-30f9-4831-a94d-9828789d4186" />
+>
+<option>19L Water Can</![Uploading image.png…]()
+>
 </select>
 
 <input type="number" placeholder="Quantity">
@@ -268,9 +272,9 @@ Our mission is to provide healthy, safe and refreshing water for homes and offic
 
 <div class="payment">
 
-<div>💳 Bank Transfer</div>
-<div>📱 Easypaisa</div>
-<div>📲 JazzCash</div>
+<div>💳 Bank Transfer</divxyz>
+<div>📱 Easypaisa</03479276675>
+<div>📲 JazzCash</03295136358>
 <div>💵 Cash on Delivery</div>
 
 </div>
@@ -280,7 +284,7 @@ Our mission is to provide healthy, safe and refreshing water for homes and offic
 <footer>
 
 <p>© 2026 AquaPure Premium Water</p>
-<p>Sialkot Pakistan | Phone: +92 XXX XXX XXXX</p>
+<p>Sialkot Pakistan | Phone: +92 3295136358</p>
 
 </footer>
 
